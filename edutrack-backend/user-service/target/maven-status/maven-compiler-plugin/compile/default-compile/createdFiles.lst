@@ -1,0 +1,9 @@
+com\edutrack\service\UserDetailsServiceImpl.class
+com\edutrack\util\JwtAuthenticationFilter.class
+com\edutrack\service\UserService.class
+com\edutrack\util\JwtUtil.class
+com\edutrack\model\User.class
+com\edutrack\controller\UserController.class
+com\edutrack\repository\UserRepository.class
+com\edutrack\UserServiceApplication.class
+com\edutrack\SecurityConfig.class
